@@ -1,4 +1,6 @@
 Welcome to the ROS-Toolbox wiki!
+Instructions here were tested March 2018 on Ubuntu 16.04 using ROS Kinetic and Gazebo7
+
 ## Installing ROS
 Based on [this link](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
@@ -48,3 +50,5 @@ cd ~/catkin_ws/
 catkin_make
 ```
 Cmake errors are common here. For some common errors, check the troubleshooting page.
+When catkin_make is successful, run 
+`source ~/catkin_ws/devel/setup.bash` in the catkin_ws folder.
