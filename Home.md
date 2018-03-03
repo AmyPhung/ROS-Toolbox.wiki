@@ -52,3 +52,5 @@ catkin_make
 Cmake errors are common here. For some common errors, check the troubleshooting page.
 When catkin_make is successful, run 
 `source ~/catkin_ws/devel/setup.bash` in the catkin_ws folder.
+
+Run `roslaunch simple_create create_world.launch` to launch simulation
